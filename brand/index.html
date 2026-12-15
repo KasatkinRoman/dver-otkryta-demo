@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Брендбук «Дверь открыта»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Literata:wght@600;700&display=swap">
+<style>
+:root{--paper:#F6F2EA;--ink:#1E2328;--muted:#525A63;--light:#E9A66B;--evening:#1B2B29;--muted-dark:#C9CFC9;--pine:#1F5A5A;--warm:#B4612A;--sage:#E3EEE9;--line:#DDD5C7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.55 "Golos Text",system-ui,"PT Sans",sans-serif;overflow-wrap:break-word}
+h1,h2,h3,.serif{font-family:Literata,Georgia,"PT Serif",serif;line-height:1.2}
+h1{font-size:clamp(2.6rem,11vw,4.5rem);font-weight:700}
+h2{font-size:clamp(1.6rem,6vw,2.2rem);font-weight:700;margin-bottom:1.25rem}
+h2::after{content:"";display:block;width:64px;height:5px;background:var(--ink);margin-top:.6rem} /* threshold */
+h3{font-size:1.25rem;font-weight:600;margin:1.75rem 0 .5rem}
+p+p,ul+p,p+ul{margin-top:.8rem}
+ul,ol{padding-left:1.2rem}
+a{color:var(--pine)}
+img,svg{max-width:100%;height:auto;display:block}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+header{padding:3.5rem 0}
+.muted{color:var(--muted);font-size:.95rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.box{background:#fff;border-radius:12px;padding:1.25rem;min-width:0}
+.stripe{border-left:6px solid var(--light)}
+.dark{background:var(--evening);color:var(--paper)}
+.dark .muted{color:var(--muted-dark)}
+.swatch{border-radius:12px;overflow:hidden;background:#fff}
+.swatch i{display:block;height:80px;background:var(--c);border-bottom:1px solid var(--line)}
+.swatch div{padding:.75rem 1rem;font-size:.95rem}
+.voice{list-style:none;padding:0}
+.voice li{display:grid;gap:.5rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.voice b{display:block;font-size:.85rem;font-weight:600;color:var(--muted)}
+.voice .why{color:var(--muted);font-size:.95rem}
+@media(min-width:700px){.voice li{grid-template-columns:1fr 1fr 12rem;gap:1.25rem}}
+.chat{display:flex;flex-direction:column;gap:.5rem;list-style:none;padding:0;max-width:30rem}
+.chat li{background:#fff;border-radius:18px;padding:.75rem 1rem;align-self:flex-end;max-width:90%}
+.chat li.in{background:var(--sage);align-self:flex-start}
+.arch{width:min(100%,260px);aspect-ratio:3/4;border-radius:999px 999px 0 0;background:var(--evening);color:var(--paper);display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:1.5rem}
+
+/* Carriers: sizes are in cqw so each mock-up keeps its print proportions. */
+.carrier{container-type:inline-size;width:100%;min-width:0}
+.sheet{position:relative;overflow:hidden;border-radius:8px;box-shadow:0 6px 24px rgba(30,35,40,.14);line-height:1.35}
+.sheet:not(.dark){background:var(--paper);border:1px solid var(--line)}
+.card{aspect-ratio:90/50}
+.card-front{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2cqw}
+.card-front img{width:22.2cqw}
+.card-front .serif{font-size:5.1cqw;font-weight:700}
+.card-back{padding:5cqw 8cqw 4cqw 5cqw;display:flex;flex-direction:column}
+.card-back::after{content:"";position:absolute;top:0;right:0;bottom:0;width:3.33cqw;background:var(--light)}
+.a6{aspect-ratio:105/148;padding:7cqw;display:flex;flex-direction:column}
+.a6.back{border-left:2.5cqw solid var(--light)}
+.sign{aspect-ratio:4/3;display:flex;align-items:center;gap:5cqw;padding:7cqw}
+.sign img{width:30cqw;flex:none}
+.avatar{width:160px;border-radius:50%}
+.avatar.square{border-radius:12px}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <img src="mark-light.svg" alt="Знак: приоткрытая дверь в арке и свет на пороге" width="96" height="96">
+  <h1>Дверь открыта</h1>
+  <p>Христианская община «Слово жизни»</p>
+  <p class="muted">Брендбук. Черновик от 14.12.2026: ничего не опубликовано, название утверждено 14.12.2026.</p>
+</header>
+
+<main class="wrap">
+
+<section>
+  <h2>Название и идея</h2>
+  <p><strong>Свет из приоткрытой двери.</strong> Тёплый прямоугольник света в темноте значит «здесь не спят и ждут». Приоткрытая (а не распахнутая и не закрытая) дверь значит «можно войти, никто не тянет внутрь и никто не держит».</p>
+  <p>Для тех, кто устал от зависимости, своей или близкого, и боится, что его запрут или будут «лечить» обещаниями, «Дверь открыта» — это христианская община, где живут вместе, трудятся и молятся. Здесь ничего не обещают, никого не держат, и первый шаг — просто разговор.</p>
+  <p>«Дверь открыта» — название места, «Слово жизни» — кто за ним стоит. На лендинге и визитке подпись обязательна: «Дверь открыта — христианская община „Слово жизни“». На аватаре и вывеске можно без подписи. Логотип «Слова жизни» рядом не ставим без согласования с руководством церкви.</p>
+  <p class="muted">Характер: тепло, прямо, без героизма и «спасательства». Без позы героя («победим зависимость!») и без нотаций.</p>
+</section>
+
+<section>
+  <h2>Варианты названия: топ-3</h2>
+  <div class="grid">
+    <article class="box stripe">
+      <h3 style="margin-top:0">1. Дверь открыта</h3>
+      <p><strong>Рекомендуем.</strong> Войти можно в любой день и в любом состоянии, выйти — в любой момент. Опора: Ин 10:9 и Откр 3:8 (цитаты сверить по Синодальному переводу перед печатью).</p>
+      <p class="muted">По телефону: «Община „Дверь открыта“, здравствуйте». Риски: бытовое словосочетание, трудно искать без уточнения; похоже на «Открытые двери».</p>
+    </article>
+    <article class="box">
+      <h3 style="margin-top:0">2. Отчий дом</h3>
+      <p>Притча из Лк 15: возвращение, где не упрекают, а встречают.</p>
+      <p class="muted">Риски: для неверующих звучит церковно и немного архаично; для тех, кто едет с согласия родителей, смысл может спутаться.</p>
+    </article>
+    <article class="box">
+      <h3 style="margin-top:0">3. Причал</h3>
+      <p>Место, где можно остановиться после шторма. Без религиозной лексики.</p>
+      <p class="muted">Риски: морская метафора в Подмосковье натянута; «морские» названия популярны в отрасли; связи со «Словом жизни» почти нет.</p>
+    </article>
+  </div>
+  <p class="muted" style="margin-top:1rem">Не проверены: товарные знаки (ФИПС), домены, ники в мессенджерах и соцсетях, Яндекс Бизнес и 2ГИС, реестр НКО. Поиск в интернете был неполным: «не нашли» не значит «свободно».</p>
+</section>
+
+<section>
+  <h2>Слоган</h2>
+  <p class="serif" style="font-size:clamp(2rem,8vw,3.2rem);font-weight:700">Можно просто спросить</p>
+  <p class="muted">Основной: лендинг, реклама, карточки.</p>
+  <h3>Подпись к знаку</h3>
+  <p>«Войти можно в любой день. Уйти — в любой момент.» (вывеска, визитка, листовка)</p>
+  <h3>Запасные</h3>
+  <p>«Здесь вас ждут и не держат»; «Заходите поговорить».</p>
+</section>
+
+<section>
+  <h2>Логотип</h2>
+  <div class="grid">
+    <figure class="box" style="background:var(--paper);border:1px solid var(--line)">
+      <!-- inline copy of logo-light.svg so the web fonts apply -->
+      <svg viewBox="0 0 400 96" role="img" aria-label="Дверь открыта. Христианская община «Слово жизни»">
+        <g transform="translate(10 4) scale(1.25)">
+          <path d="M17 61V28a15 15 0 0 1 30 0v33z" fill="#E9A66B"/><path d="M17 28l13 5v25l-13 3z" fill="#1E2328"/><path d="M30 61h17l9 3H38z" fill="#E9A66B"/><path d="M14 61V28a18 18 0 0 1 36 0v33" fill="none" stroke="#1E2328" stroke-width="6"/>
+        </g>
+        <text x="96" y="52" fill="#1E2328" font-family="Literata, Georgia, serif" font-weight="700" font-size="34">Дверь открыта</text>
+        <text x="97" y="76" fill="#525A63" font-family="'Golos Text', system-ui, sans-serif" font-size="14.5">христианская община «Слово жизни»</text>
+      </svg>
+      <figcaption class="muted">На светлом: <a href="logo-light.svg">logo-light.svg</a>, <a href="mark-light.svg">mark-light.svg</a></figcaption>
+    </figure>
+    <figure class="box dark">
+      <!-- inline copy of logo-dark.svg (background comes from the box) -->
+      <svg viewBox="0 0 400 96" role="img" aria-label="Дверь открыта. Христианская община «Слово жизни», на тёмном">
+        <g transform="translate(10 4) scale(1.25)">
+          <path d="M17 61V28a15 15 0 0 1 30 0v33z" fill="#E9A66B"/><path d="M17 28l13 5v25l-13 3z" fill="#F6F2EA"/><path d="M30 61h17l9 3H38z" fill="#E9A66B"/><path d="M14 61V28a18 18 0 0 1 36 0v33" fill="none" stroke="#F6F2EA" stroke-width="6"/>
+        </g>
+        <text x="96" y="52" fill="#F6F2EA" font-family="Literata, Georgia, serif" font-weight="700" font-size="34">Дверь открыта</text>
+        <text x="97" y="76" fill="#C9CFC9" font-family="'Golos Text', system-ui, sans-serif" font-size="14.5">христианская община «Слово жизни»</text>
+      </svg>
+      <figcaption class="muted">На тёмном: <a style="color:var(--light)" href="logo-dark.svg">logo-dark.svg</a>, <a style="color:var(--light)" href="mark-dark.svg">mark-dark.svg</a></figcaption>
+    </figure>
+  </div>
+  <ul style="margin-top:1.5rem">
+    <li>Свет в знаке всегда <strong>#E9A66B</strong>, на любом фоне.</li>
+    <li>Охранное поле со всех сторон: две толщины рамки (12 из 60 единиц знака).</li>
+    <li>Минимальный размер: 24 px или 8 мм по высоте. Для фавикона — арка со светом без полотна и без полосы на полу (ещё не нарисован).</li>
+    <li>Нельзя: поворачивать, растягивать, добавлять градиент или тень, менять цвет света, ставить на фото без плашки, закрывать дверь.</li>
+    <li>Перед печатью установить Literata и Golos Text и перевести текст в кривые.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Палитра</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(140px,1fr))">
+    <div class="swatch" style="--c:#F6F2EA"><i></i><div><strong>Бумага</strong><br>#F6F2EA<br><span class="muted">основной светлый фон</span></div></div>
+    <div class="swatch" style="--c:#1E2328"><i></i><div><strong>Чернила</strong><br>#1E2328<br><span class="muted">текст, знак на светлом</span></div></div>
+    <div class="swatch" style="--c:#525A63"><i></i><div><strong>Вторичный</strong><br>#525A63<br><span class="muted">подписи на светлом</span></div></div>
+    <div class="swatch" style="--c:#E9A66B"><i></i><div><strong>Свет</strong><br>#E9A66B<br><span class="muted">знак, акцент на тёмном, плашки</span></div></div>
+    <div class="swatch" style="--c:#1B2B29"><i></i><div><strong>Вечер</strong><br>#1B2B29<br><span class="muted">тёмный фон</span></div></div>
+    <div class="swatch" style="--c:#C9CFC9"><i></i><div><strong>Вторичный на тёмном</strong><br>#C9CFC9<br><span class="muted">подписи на «Вечере»</span></div></div>
+    <div class="swatch" style="--c:#1F5A5A"><i></i><div><strong>Хвоя</strong><br>#1F5A5A<br><span class="muted">кнопки и ссылки</span></div></div>
+    <div class="swatch" style="--c:#B4612A"><i></i><div><strong>Тепло</strong><br>#B4612A<br><span class="muted">крупные цифры 103/112, графика</span></div></div>
+    <div class="swatch" style="--c:#E3EEE9"><i></i><div><strong>Шалфей</strong><br>#E3EEE9<br><span class="muted">мягкие секции, пузыри</span></div></div>
+    <div class="swatch" style="--c:#DDD5C7"><i></i><div><strong>Линия</strong><br>#DDD5C7<br><span class="muted">разделители</span></div></div>
+  </div>
+  <p style="margin-top:1.25rem">Примерно 70% «Бумага» или «Вечер», 20% «Чернила», 10% «Свет» и акцентов. Один акцент на экран.</p>
+  <p class="muted">«Свет» на «Бумаге» — никогда для текста (1,86:1). «Тепло» на «Бумаге» — только от 24 px (18,66 px жирный) и графика (4,02:1). Контраст посчитан по WCAG 2.x, файл contrast.py.</p>
+</section>
+
+<section>
+  <h2>Шрифты</h2>
+  <div class="grid">
+    <div class="box">
+      <p class="serif" style="font-size:2rem;font-weight:700">Literata 700</p>
+      <p class="serif" style="font-size:1.4rem;font-weight:600">Можно просто спросить. 103</p>
+      <p class="serif" style="font-weight:600">АБВГДЕЁЖЗИЙКЛМНОП абвгдеёжзийклмноп 0123456789</p>
+      <p class="muted">Заголовки и словесный знак. Запасные: Georgia, PT Serif.</p>
+    </div>
+    <div class="box">
+      <p style="font-size:2rem;font-weight:600">Golos Text 600</p>
+      <p>Каждый вечер можно позвонить родным. Golos Text 400</p>
+      <p>АБВГДЕЁЖЗИЙКЛМНОП абвгдеёжзийклмноп 0123456789</p>
+      <p class="muted">Текст, интерфейс, подписи. Запасные: system-ui, PT Sans.</p>
+    </div>
+  </div>
+  <p style="margin-top:1.25rem">Обычный регистр, без капса в заголовках. Текст на экране от 17 px, в печати от 9 pt. Заголовок крупнее текста минимум в 3 раза. Оба шрифта бесплатные (SIL OFL, Google Fonts).</p>
+</section>
+
+<section>
+  <h2>Голос</h2>
+  <p>Говорим спокойно, на «вы», коротко, без восклицательных знаков. Сначала факт, потом чувство. Где не знаем — так и говорим.</p>
+  <ul class="voice">
+    <li><div><b>Говорим</b>Можно приехать в любом состоянии. Если человеку совсем плохо, сначала звоните 103.</div><div><b>Не говорим</b>«Заберём в любом состоянии!»</div><div class="why">Мы не «забираем», и медицина первой</div></li>
+    <li><div><b>Говорим</b>Уйти можно в любой момент.</div><div><b>Не говорим</b>«Мы не держим силой, у нас всё добровольно, никаких решёток!»</div><div class="why">Список отрицаний звучит подозрительно</div></li>
+    <li><div><b>Говорим</b>Каждый вечер можно позвонить родным.</div><div><b>Не говорим</b>«Связь с семьёй сохраняется в рамках программы»</div><div class="why">Канцелярит скрывает правду</div></li>
+    <li><div><b>Говорим</b>Мы не лечим и ничего не гарантируем. Мы живём вместе, работаем, занимаемся спортом, читаем Библию и молимся.</div><div><b>Не говорим</b>«Эффективная программа реабилитации с высоким процентом успеха»</div><div class="why">Нет медлицензии и нет цифр</div></li>
+    <li><div><b>Говорим</b>Верить не обязательно.</div><div><b>Не говорим</b>«Бог исцелит каждого, кто придёт»</div><div class="why">Обещание результата и давление</div></li>
+    <li><div><b>Говорим</b>Условия расскажем по телефону.</div><div><b>Не говорим</b>«Цены от 0 ₽! Акция!»</div><div class="why">Торговый тон убивает доверие</div></li>
+    <li><div><b>Говорим</b>«человек», «тот, кто к нам приехал», «живёт у нас»</div><div><b>Не говорим</b>«наркоман», «алкоголик», «пациент», «реабилитант», «зависимый» как ярлык</div><div class="why">Стигма и медицинская лексика</div></li>
+    <li><div><b>Говорим</b>Имя пастора и «я», если он сам пишет</div><div><b>Не говорим</b>«Наши специалисты», «команда профессионалов»</div><div class="why">Отвечает живой человек, а не отдел</div></li>
+  </ul>
+  <h3>Стоп-слова</h3>
+  <p>Не используем нигде, кроме отрицаний «мы не…»: лечение, терапия, клиника, пациент, гарантия, процент успеха, выезд за пациентом, мотивация (в смысле доставки), «вылечим», «навсегда», «100%», «спасём».</p>
+  <p class="muted">Проверка: прочитать вслух, как по телефону. Если так не сказали бы уставшему человеку в 23:00, переписываем.</p>
+</section>
+
+<section>
+  <h2>Графические приёмы</h2>
+  <ul>
+    <li><strong>Арка как рамка</strong> для фото и ключевых плашек (радиус — половина ширины). Не больше одной на страницу.</li>
+    <li><strong>Полоса света</strong> у края блока или карточки: выделяет главное (контакт, «Если плохо прямо сейчас»).</li>
+    <li><strong>Порог</strong> — толстая линия «Чернила» или «Свет» под заголовком или над контактами.</li>
+    <li><strong>Воздух:</strong> крупный заголовок, остальное спокойно.</li>
+    <li><strong>Пузыри переписки</strong> — всегда с подписью «пример».</li>
+  </ul>
+  <h3>Пример переписки</h3>
+  <ul class="chat">
+    <li class="in">Здравствуйте. Мой близкий человек уже несколько лет пьёт. Я не знаю, что делать</li>
+    <li>Здравствуйте. Хорошо, что написали. Расскажите, что происходит сейчас, и мы ответим на любые вопросы. Ни к чему не обязываем</li>
+  </ul>
+  <p class="muted">пример</p>
+  <p><strong>Никогда:</strong> кресты и голуби как декор, рассветы, сломанные цепи, бутылки, шприцы, таблетки, руки за решёткой, «до/после», силуэты в капюшоне, фиолетовые градиенты, стекло, стоковые улыбающиеся люди.</p>
+</section>
+
+<section>
+  <h2>Правила фото</h2>
+  <div class="grid" style="align-items:start">
+    <div class="arch">Без лиц по умолчанию: руки за работой, хлеб на столе, свет в окне</div>
+    <ul>
+      <li>Снимаем: руки за работой, инструменты, огород, хлеб, ботинки у порога, спортплощадку, Библию на столе, дверь, свет в окне, пейзаж.</li>
+      <li>Лицо — только с письменного согласия на конкретное использование (сайт, соцсети, печать), с правом отозвать. Согласие храним.</li>
+      <li><strong>Несовершеннолетние — никогда, даже со спины и с согласием родителей.</strong></li>
+      <li>Не снимаем людей в опьянении, в ломке, в первые дни, плачущих, в больничном виде.</li>
+      <li>Не показываем то, что выдаёт место: номера домов и машин, таблички улиц, ориентиры. Удаляем геометки (EXIF).</li>
+      <li>Свет естественный и тёплый, без «драматичных» фильтров и ч/б «тоски».</li>
+      <li>Сток — только предметы и природа, пока нет своих фото.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Носители</h2>
+
+  <h3>Визитка 90×50 мм</h3>
+  <div class="grid">
+    <div class="carrier">
+      <div class="sheet card card-front dark">
+        <img src="mark-dark.svg" alt="">
+        <p class="serif">Дверь открыта</p>
+      </div>
+    </div>
+    <div class="carrier">
+      <div class="sheet card card-back">
+        <p class="serif" style="font-size:4.3cqw;font-weight:700">Можно просто спросить</p>
+        <p style="font-size:3.5cqw;margin-top:4cqw">Александр Рязанцев, руководитель</p>
+        <p style="font-size:6cqw;font-weight:600">+7 926 484-84-99</p>
+        <p style="font-size:3.5cqw;margin:0">Telegram · WhatsApp · MAX</p>
+        <p style="font-size:2.9cqw;color:var(--muted);margin-top:auto">Христианская община «Слово жизни», Клинский р-н, Московская обл. Не медицинская организация</p>
+      </div>
+    </div>
+  </div>
+  <p class="muted">Без фото, без слов «зависимость» и «реабилитация».</p>
+
+  <h3>Аватар для мессенджеров</h3>
+  <div style="display:flex;flex-wrap:wrap;gap:1rem">
+    <img class="avatar square" src="avatar.svg" alt="Аватар, квадрат">
+    <img class="avatar" src="avatar.svg" alt="Аватар, круглая обрезка">
+  </div>
+  <p>Имя канала: «Дверь открыта — Слово жизни». Описание: «Христианская община. Можно просто спросить. Не медицинская организация. Если плохо прямо сейчас — 103».</p>
+  <p class="muted">Файл <a href="avatar.svg">avatar.svg</a>, экспорт в PNG 512 и 1024.</p>
+
+  <h3>Карточка для пасторов, A6 (105×148 мм)</h3>
+  <p>Пастор или служитель отдаёт её человеку или родственнику либо держит у себя.</p>
+  <div class="grid" style="margin-top:.8rem">
+    <div class="carrier">
+      <div class="sheet a6">
+        <img src="mark-light.svg" alt="" style="width:24cqw">
+        <p class="serif" style="font-size:8cqw;font-weight:700;margin-top:3cqw">Дверь открыта</p>
+        <p style="font-size:4cqw;color:var(--muted);margin:0">христианская община «Слово жизни»</p>
+        <p class="serif" style="font-size:13cqw;font-weight:700;line-height:1.1;margin-top:auto">Можно просто спросить</p>
+        <p style="font-size:8cqw;font-weight:600;border-top:1.5cqw solid var(--ink);padding-top:4cqw;margin-top:8cqw">+7 926 484-84-99</p>
+      </div>
+    </div>
+    <div class="carrier">
+      <div class="sheet a6 back">
+        <p class="serif" style="font-size:7cqw;font-weight:700">Что важно знать</p>
+        <ul style="font-size:4.3cqw;padding-left:4cqw;margin-top:4cqw;display:grid;gap:2cqw">
+          <li>Принимаем всех.</li>
+          <li>Можно приехать нетрезвым; при тяжёлом состоянии сначала 103.</li>
+          <li>Несовершеннолетних — с согласия родителей.</li>
+          <li>Верить не обязательно.</li>
+          <li>Живём вместе: труд, хозяйство, спорт, Библия и молитва.</li>
+          <li>Уйти можно в любой момент, каждый вечер можно звонить родным.</li>
+          <li>Мы не медицинская организация и ничего не гарантируем.</li>
+        </ul>
+        <p style="font-size:4.6cqw;font-weight:600;margin-top:auto">Условия расскажем по телефону<br>+7 926 484-84-99</p>
+        <p style="font-size:3.6cqw;color:var(--muted);margin-top:2cqw">Для пастора: можно позвонить вместе с человеком.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3>Табличка у входа, 400×300 мм (акрил или композит)</h3>
+  <div class="carrier" style="max-width:520px">
+    <div class="sheet sign dark">
+      <img src="mark-dark.svg" alt="">
+      <div>
+        <p class="serif" style="font-size:8cqw;font-weight:700">Дверь открыта</p>
+        <p style="font-size:3.8cqw;color:var(--muted-dark)">христианская община «Слово жизни»</p>
+      </div>
+    </div>
+  </div>
+  <p class="muted" style="margin-top:.8rem">Табличка сообщает соседям, кто здесь живёт. Слово «зависимость» не пишем, телефон не указываем. Сначала спросить у живущих, нужна ли табличка; возможный вариант — только знак.</p>
+</section>
+
+</main>
+</body>
+</html>

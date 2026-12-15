@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 96" role="img" aria-label="Дверь открыта. Христианская община «Слово жизни»">
+
+  <g transform="translate(10 4) scale(1.25)">
+  <path d="M17 61V28a15 15 0 0 1 30 0v33z" fill="#E9A66B"/>
+  <path d="M17 28l13 5v25l-13 3z" fill="#1E2328"/>
+  <path d="M30 61h17l9 3H38z" fill="#E9A66B"/>
+  <path d="M14 61V28a18 18 0 0 1 36 0v33" fill="none" stroke="#1E2328" stroke-width="6"/>
+  </g>
+  <text x="96" y="52" fill="#1E2328" font-family="Literata, Georgia, serif" font-weight="700" font-size="34">Дверь открыта</text>
+  <text x="97" y="76" fill="#525A63" font-family="'Golos Text', system-ui, sans-serif" font-size="14.5">христианская община «Слово жизни»</text>
+</svg>

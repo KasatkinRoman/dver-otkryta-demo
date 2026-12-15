@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 7 60 60" role="img" aria-label="Дверь открыта: знак">
+  <path d="M17 61V28a15 15 0 0 1 30 0v33z" fill="#E9A66B"/>
+  <path d="M17 28l13 5v25l-13 3z" fill="#1E2328"/>
+  <path d="M30 61h17l9 3H38z" fill="#E9A66B"/>
+  <path d="M14 61V28a18 18 0 0 1 36 0v33" fill="none" stroke="#1E2328" stroke-width="6"/>
+</svg>
